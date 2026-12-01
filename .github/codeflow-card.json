@@ -204,6 +204,108 @@
           "total": 4721
         }
       ]
+    },
+    {
+      "at": "2026-12-01T08:30:50.057Z",
+      "sha": "4859fac025fa871ca64e052c65297ab7fcc015bb",
+      "pr": null,
+      "actor": "tranzmatt",
+      "files": 3451,
+      "functions": 10294,
+      "loc": 741759,
+      "languages": 19,
+      "topLanguages": [
+        {
+          "ext": "ts",
+          "pct": 71,
+          "lines": 527484
+        },
+        {
+          "ext": "json",
+          "pct": 9,
+          "lines": 69442
+        },
+        {
+          "ext": "tsx",
+          "pct": 9,
+          "lines": 67195
+        },
+        {
+          "ext": "md",
+          "pct": 5,
+          "lines": 39670
+        },
+        {
+          "ext": "sql",
+          "pct": 3,
+          "lines": 25309
+        }
+      ],
+      "dead": 156,
+      "deadPct": 1.5,
+      "circular": 1,
+      "godObjects": 1,
+      "avgCoupling": 13.2,
+      "securityIssues": 382,
+      "patterns": 11,
+      "duplicates": 47,
+      "layerViolations": 3795,
+      "connections": 45493,
+      "avgFnLines": 15.6,
+      "longestFn": 16,
+      "testFiles": 1018,
+      "testRatio": 29.5,
+      "topFolders": [
+        {
+          "name": "server",
+          "count": 1412
+        },
+        {
+          "name": "tests",
+          "count": 1034
+        },
+        {
+          "name": "scripts",
+          "count": 357
+        },
+        {
+          "name": "client",
+          "count": 248
+        },
+        {
+          "name": "docs",
+          "count": 239
+        }
+      ],
+      "folders": 5,
+      "grade": "F",
+      "score": 55,
+      "topBlast": {
+        "path": "client/index.html",
+        "direct": 2068,
+        "transitive": 3294,
+        "total": 5362
+      },
+      "fragility": [
+        {
+          "path": "client/index.html",
+          "direct": 2068,
+          "transitive": 3294,
+          "total": 5362
+        },
+        {
+          "path": "server/claude-runner.ts",
+          "direct": 1790,
+          "transitive": 3293,
+          "total": 5083
+        },
+        {
+          "path": "client/src/components/treasury-saved-comparisons.tsx",
+          "direct": 1427,
+          "transitive": 3294,
+          "total": 4721
+        }
+      ]
     }
   ]
 }
